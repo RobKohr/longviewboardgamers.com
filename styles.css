@@ -125,6 +125,14 @@ h1 {
     background: #d32f2f;
 }
 
+.link-button.discord {
+    background: #5865f2;
+}
+
+.link-button.discord:hover {
+    background: #4752c4;
+}
+
 .email {
     margin: 20px 0;
     padding: 15px;
